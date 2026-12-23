@@ -2,7 +2,7 @@
 
 A question-answering app built with **Retrieval-Augmented Generation (RAG)**. It answers questions about India's labour market using only official MoSPI PLFS (Periodic Labour Force Survey) press notes, and shows the **file name and page number** behind every answer. If the documents do not contain the answer, it says so instead of guessing.
 
-**Live demo:** _add your Streamlit link here_
+**Live demo:** https://labour-data-rag.streamlit.app/
 
 ![App screenshot](screenshot.png)
 
